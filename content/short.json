@@ -1,0 +1,12 @@
+{
+  "id": "demo-loss-aversion",
+  "scenes": [
+    { "text": "Losing fifty dollars hurts more than winning fifty feels good.", "keywords": ["losing", "hurts"] },
+    { "text": "Psychologists call it loss aversion. Losses weigh roughly twice as much.", "keywords": ["loss", "aversion", "twice"] },
+    { "text": "So you hold the losing stock, and sell the winner too soon.", "keywords": ["hold", "losing", "sell", "winner"] }
+  ],
+  "sfx": [
+    { "name": "whoosh", "prompt": "subtle modern whoosh", "seconds": 0.6 },
+    { "name": "pop", "prompt": "soft digital pop", "seconds": 0.5 }
+  ]
+}

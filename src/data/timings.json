@@ -1,0 +1,206 @@
+{
+  "id": "demo-loss-aversion",
+  "scenes": [
+    {
+      "audio": "audio/scene-1.mp3",
+      "seconds": 4.022857,
+      "durationInFrames": 121,
+      "keywords": [
+        "losing",
+        "hurts"
+      ],
+      "words": [
+        {
+          "text": "Losing",
+          "start": 0,
+          "end": 0.36
+        },
+        {
+          "text": "fifty",
+          "start": 0.453,
+          "end": 0.72
+        },
+        {
+          "text": "dollars",
+          "start": 0.766,
+          "end": 1.161
+        },
+        {
+          "text": "hurts",
+          "start": 1.207,
+          "end": 1.44
+        },
+        {
+          "text": "more",
+          "start": 1.498,
+          "end": 1.637
+        },
+        {
+          "text": "than",
+          "start": 1.66,
+          "end": 1.776
+        },
+        {
+          "text": "winning",
+          "start": 1.823,
+          "end": 2.055
+        },
+        {
+          "text": "fifty",
+          "start": 2.125,
+          "end": 2.473
+        },
+        {
+          "text": "feels",
+          "start": 2.717,
+          "end": 3.019
+        },
+        {
+          "text": "good.",
+          "start": 3.065,
+          "end": 3.994
+        }
+      ]
+    },
+    {
+      "audio": "audio/scene-2.mp3",
+      "seconds": 4.493061,
+      "durationInFrames": 135,
+      "keywords": [
+        "loss",
+        "aversion",
+        "twice"
+      ],
+      "words": [
+        {
+          "text": "Psychologists",
+          "start": 0,
+          "end": 0.697
+        },
+        {
+          "text": "call",
+          "start": 0.72,
+          "end": 0.917
+        },
+        {
+          "text": "it",
+          "start": 0.987,
+          "end": 1.057
+        },
+        {
+          "text": "loss",
+          "start": 1.138,
+          "end": 1.393
+        },
+        {
+          "text": "aversion.",
+          "start": 1.44,
+          "end": 1.95
+        },
+        {
+          "text": "Losses",
+          "start": 2.194,
+          "end": 2.589
+        },
+        {
+          "text": "weigh",
+          "start": 2.635,
+          "end": 2.798
+        },
+        {
+          "text": "roughly",
+          "start": 2.856,
+          "end": 3.135
+        },
+        {
+          "text": "twice",
+          "start": 3.181,
+          "end": 3.471
+        },
+        {
+          "text": "as",
+          "start": 3.495,
+          "end": 3.564
+        },
+        {
+          "text": "much.",
+          "start": 3.634,
+          "end": 4.458
+        }
+      ]
+    },
+    {
+      "audio": "audio/scene-3.mp3",
+      "seconds": 3.343673,
+      "durationInFrames": 101,
+      "keywords": [
+        "hold",
+        "losing",
+        "sell",
+        "winner"
+      ],
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.163
+        },
+        {
+          "text": "you",
+          "start": 0.221,
+          "end": 0.302
+        },
+        {
+          "text": "hold",
+          "start": 0.383,
+          "end": 0.546
+        },
+        {
+          "text": "the",
+          "start": 0.58,
+          "end": 0.65
+        },
+        {
+          "text": "losing",
+          "start": 0.697,
+          "end": 1.01
+        },
+        {
+          "text": "stock,",
+          "start": 1.057,
+          "end": 1.498
+        },
+        {
+          "text": "and",
+          "start": 1.672,
+          "end": 1.823
+        },
+        {
+          "text": "sell",
+          "start": 1.881,
+          "end": 2.067
+        },
+        {
+          "text": "the",
+          "start": 2.113,
+          "end": 2.183
+        },
+        {
+          "text": "winner",
+          "start": 2.218,
+          "end": 2.438
+        },
+        {
+          "text": "too",
+          "start": 2.496,
+          "end": 2.647
+        },
+        {
+          "text": "soon.",
+          "start": 2.705,
+          "end": 3.297
+        }
+      ]
+    }
+  ]
+}
