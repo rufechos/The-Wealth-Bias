@@ -1,6 +1,8 @@
 # The Wealth Bias
 
-Shorts en inglés sobre psicología del dinero y finanzas conductuales (EE. UU., Reino Unido, Canadá, Australia).
+Shorts en inglés (EE. UU., Reino Unido, Canadá, Australia). **Objetivo: maximizar la viralidad, sin límite de tema.**
+El usuario no quiere restringirse a finanzas ni búsquedas sesgadas. La guía es `research/estrategia-viral.md`; si contradice
+al resto de este archivo en tema, duración, número de palabras o estructura, manda ella.
 Formato: 1080x1920, 30 fps, 35-55 s. Voz: Brian (`nPczCjzI2devNBz1zQrb`), `eleven_v3`,
 stability 0.5, similarity_boost 0.75, style 0.4, acelerada x1,1. El usuario pidió una voz con subidas y bajadas, no plana.
 
@@ -13,11 +15,11 @@ Los colores se definen en `src/theme.ts`. Logo en `brand/logo.svg` y banner en `
 - La clave de ElevenLabs está guardada en el entorno de la nube y la inyecta el proxy. En local se usa la variable `ELEVENLABS_API_KEY`.
 
 ## Presupuesto de vidIQ (1 Short al día, plan de 150 créditos al mes)
-Todo se hace en una sesión semanal, los lunes. Máximo 30 créditos por semana; 20 hasta el 27 de enero de 2027.
+Todo se hace en una sesión semanal, los lunes. Máximo 30 créditos por semana; 10 hasta el 27 de enero de 2027, más lo que sumen los créditos diarios gratuitos.
 - Reclama antes los créditos diarios gratuitos (`vidiq_daily_credits_claim`). Lo que sumen es margen, no gasto previsto.
-- Investigación, 10-20 créditos: 2 búsquedas de outliers con muchos resultados y, si hay margen, 1 de palabras clave y
+- Investigación, 5-20 créditos: 1-2 búsquedas de outliers **sin palabras clave** y con muchos resultados y, si hay margen, 1 de palabras clave y
   1 transcripción. De ahí salen **7 temas**, que se guardan en `research/topic-queue.md`.
-- Revisión de resultados, 10 créditos: 1 consulta con los datos de todos los vídeos y 1 curva de retención.
+- Revisión de resultados, 5-10 créditos: 1 consulta con los datos de todos los vídeos y 1 curva de retención.
 - El resto de días no se consulta vidIQ: se toma el siguiente tema de la cola y se verifica con búsqueda web, que es gratis.
 
 ## Monetización: finanzas e IA
@@ -29,8 +31,8 @@ presenta como asesor ni dice qué comprar o en qué invertir: contamos comportam
    `analista-resultados` revisa los vídeos de `content/archive/` con más de 72 horas.
    Aplica como mucho un experimento por vídeo y anótalo en `content/short.json`: `experiment` y `prediction`
    (retención a 3 s y porcentaje medio visto que esperas).
-1. **Investigación (vidIQ, solo en la sesión semanal; a diario se usa `research/topic-queue.md`):** outliers >5x de los últimos 7 días sobre "money psychology", "behavioral finance",
-   "wealth habits", "hidden economics" y "cognitive biases money". Analiza los mejores y su gancho; pide
+1. **Investigación (vidIQ, solo en la sesión semanal; a diario se usa `research/topic-queue.md`):** outliers recientes de canales pequeños,
+   sin tema ni nicho, clasificados por formato. Analiza los mejores y su gancho; pide
    transcripciones y comentarios solo si cabe en el presupuesto. Elige un tema original que no esté en `research/published-topics.log` y añádelo.
 2. **Guion:** 90-120 palabras en 5-7 escenas de 4-8 s. Gancho contraintuitivo en los 2 primeros segundos, sin saludos,
    frases cortas y final en bucle. Comprueba con una fuente las cifras y estudios que cites. Escríbelo en `content/short.json`:
