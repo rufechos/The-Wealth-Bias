@@ -14,7 +14,11 @@ if (process.env.HTTPS_PROXY && !process.env.NODE_USE_ENV_PROXY) {
 }
 
 const FPS = 30;
-const VOICE_ID = "nPczCjzI2devNBz1zQrb"; // Brian
+const VOICES = {
+  brian: "nPczCjzI2devNBz1zQrb", // Documental
+  you: "TX3LPaxmHKxFdv7VOQHJ", // Liam: narrador con descaro
+  dark: "N2lVS1w4EtoT3dr4eOWO", // Callum: la oscuridad
+};
 const API = "https://api.elevenlabs.io/v1";
 const AUDIO = "public/audio";
 const SFX = `${AUDIO}/sfx`;
@@ -93,7 +97,9 @@ mkdirSync("out", { recursive: true });
 
 const generated = [];
 for (const scene of short.scenes) {
-  const res = await post(`/text-to-speech/${VOICE_ID}/with-timestamps?output_format=mp3_44100_128`, {
+  const voice = VOICES[scene.speaker ?? "brian"];
+  if (!voice) throw new Error(`Voz desconocida: ${scene.speaker}`);
+  const res = await post(`/text-to-speech/${voice}/with-timestamps?output_format=mp3_44100_128`, {
     text: scene.voice ?? scene.text, // `voice` lleva las indicaciones de interpretación: [curious], [shocked]...
     model_id: "eleven_v3",
     voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0.4 },
@@ -114,6 +120,7 @@ const scenes = generated.map((g, i) => {
     audio: `audio/${name}`,
     seconds,
     durationInFrames: Math.ceil(seconds * FPS),
+    speaker: short.scenes[i].speaker ?? "brian",
     keywords: short.scenes[i].keywords,
     words: toWords(g.alignment).map((w) => ({ ...w, start: move(w.start), end: move(w.end) })),
   };
