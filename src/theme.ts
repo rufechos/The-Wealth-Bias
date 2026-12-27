@@ -1,14 +1,14 @@
 import { loadFont } from "@remotion/fonts";
 import { staticFile } from "remotion";
 
-// Identidad del canal: tinta de billete, papel y oro.
+// Identidad del canal: negro carbón, blanco y verde esmeralda (igual que el logo).
 export const C = {
-  ink: "#0C211B",
-  inkSoft: "#17382E",
-  line: "#2F6652",
-  paper: "#F4EBD6",
-  gold: "#F5B92E",
-  gain: "#6BE0A2",
+  ink: "#090A0F",
+  inkSoft: "#10261F",
+  line: "#1C5A47",
+  paper: "#FFFFFF",
+  accent: "#10B981",
+  gain: "#10B981",
   loss: "#FF6250",
 } as const;
 

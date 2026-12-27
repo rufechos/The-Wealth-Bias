@@ -4,7 +4,7 @@ import { C } from "../theme";
 
 export const IconBadge: React.FC<{ icon: LucideIcon; color?: string; size?: number; delay?: number }> = ({
   icon: Icon,
-  color = C.gold,
+  color = C.accent,
   size = 260,
   delay = 0,
 }) => {

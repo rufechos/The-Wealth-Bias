@@ -1,7 +1,7 @@
 {
-  "name": "shorts-studio",
+  "name": "the-wealth-bias",
   "version": "1.0.0",
-  "description": "Estudio de YouTube Shorts con Remotion",
+  "description": "The Wealth Bias: estudio de YouTube Shorts con Remotion",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
@@ -32,6 +32,7 @@
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
+    "logo": "node scripts/render-logo.mjs",
     "audio": "node scripts/generate-audio.mjs",
     "render": "remotion render src/index.ts ViralShort out/short-final.mp4"
   },

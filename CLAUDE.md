@@ -1,8 +1,12 @@
-# Estudio de YouTube Shorts
+# The Wealth Bias
 
 Shorts en inglés sobre psicología del dinero y finanzas conductuales (EE. UU., Reino Unido, Canadá, Australia).
 Formato: 1080x1920, 30 fps, 35-55 s. Voz: Brian (`nPczCjzI2devNBz1zQrb`), `eleven_turbo_v2_5`,
 stability 0.40, similarity_boost 0.75, style 0.15.
+
+## Identidad
+Fondo `#090A0F`, blanco `#FFFFFF`, esmeralda `#10B981` (ganancias y palabras clave), rojo `#FF6250` solo para pérdidas.
+Los colores se definen en `src/theme.ts`. Logo en `brand/logo.svg`; `npm run logo` regenera los PNG.
 
 ## Seguridad
 - Ninguna clave, token ni contraseña entra en el repositorio, los commits o los registros.

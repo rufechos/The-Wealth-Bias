@@ -1,6 +1,6 @@
-# Shorts Studio
+# The Wealth Bias
 
-Plantilla de Remotion para producir YouTube Shorts con voz de ElevenLabs. El proceso completo está en `CLAUDE.md`.
+Estudio de Remotion del canal The Wealth Bias para producir YouTube Shorts con voz de ElevenLabs. El proceso completo está en `CLAUDE.md`.
 
 ```bash
 npm install

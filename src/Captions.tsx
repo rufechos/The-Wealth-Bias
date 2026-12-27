@@ -62,7 +62,7 @@ export const Captions: React.FC<{ words: Word[]; keywords: string[] }> = ({ word
         <span
           key={word.start}
           style={{
-            color: keywords.includes(clean(word.text)) ? C.gold : C.paper,
+            color: keywords.includes(clean(word.text)) ? C.accent : C.paper,
             opacity: t >= word.start ? 1 : 0.45,
           }}
         >
