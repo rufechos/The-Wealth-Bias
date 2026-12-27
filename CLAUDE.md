@@ -20,6 +20,10 @@ Todo se hace en una sesión semanal, los lunes. Máximo 30 créditos por semana;
 - Revisión de resultados, 10 créditos: 1 consulta con los datos de todos los vídeos y 1 curva de retención.
 - El resto de días no se consulta vidIQ: se toma el siguiente tema de la cola y se verifica con búsqueda web, que es gratis.
 
+## Monetización: finanzas e IA
+YouTube no monetiza a "personas" de IA que se presentan como expertos y aconsejan sobre finanzas. El narrador nunca se
+presenta como asesor ni dice qué comprar o en qué invertir: contamos comportamiento, estudios e historias, con fuentes.
+
 ## Pipeline por vídeo
 0. **Aprender:** lee `research/learnings.md` y aplica sus reglas. Una vez por semana, el agente
    `analista-resultados` revisa los vídeos de `content/archive/` con más de 72 horas.
