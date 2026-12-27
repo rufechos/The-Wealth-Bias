@@ -18,7 +18,8 @@ const VOICE_ID = "nPczCjzI2devNBz1zQrb"; // Brian
 const API = "https://api.elevenlabs.io/v1";
 const AUDIO = "public/audio";
 const SFX = `${AUDIO}/sfx`;
-const MAX_PAUSE = 0.12; // Segundos: toda pausa más larga se recorta a esto.
+const TEMPO = 1.1; // Acelera la voz sin cambiar el tono.
+const MAX_PAUSE = 0.14; // Segundos: toda pausa más larga se recorta a esto.
 const TAIL = 0.05; // Silencio que queda al final de cada escena.
 
 const post = async (path, body) => {
@@ -44,7 +45,14 @@ const probe = (file) =>
 const toWords = ({ characters, character_start_times_seconds: s, character_end_times_seconds: e }) => {
   const words = [];
   let word = null;
+  let tag = false;
   characters.forEach((c, i) => {
+    // Las indicaciones entre corchetes no se pronuncian ni se subtitulan.
+    if (c === "[") tag = true;
+    if (tag) {
+      if (c === "]") tag = false;
+      return;
+    }
     if (/\s/.test(c)) {
       word = null;
       return;
@@ -57,7 +65,7 @@ const toWords = ({ characters, character_start_times_seconds: s, character_end_t
 };
 
 const silences = (file) => {
-  const { stderr } = spawnSync("ffmpeg", ["-hide_banner", "-i", file, "-af", `silencedetect=noise=-38dB:d=${TAIL}`, "-f", "null", "-"]);
+  const { stderr } = spawnSync("ffmpeg", ["-hide_banner", "-i", file, "-af", `silencedetect=noise=-45dB:d=${TAIL}`, "-f", "null", "-"]);
   const log = stderr.toString();
   const starts = [...log.matchAll(/silence_start: ([\d.-]+)/g)].map((m) => Math.max(0, Number(m[1])));
   const ends = [...log.matchAll(/silence_end: ([\d.]+)/g)].map((m) => Number(m[1]));
@@ -75,8 +83,8 @@ const tighten = (input, output) => {
     return keep === MAX_PAUSE ? [[start + keep / 2, end - keep / 2]] : keep ? [[start + keep, total]] : [[start, end]];
   });
   const removed = cuts.map(([a, b]) => `between(t,${a.toFixed(4)},${b.toFixed(4)})`).join("+") || "0";
-  execFileSync("ffmpeg", ["-v", "error", "-y", "-i", input, "-af", `asetnsamples=64,aselect='not(${removed})',asetpts=N/SR/TB`, "-b:a", "192k", output]);
-  return (t) => t - cuts.reduce((sum, [a, b]) => sum + Math.max(0, Math.min(t, b) - a), 0);
+  execFileSync("ffmpeg", ["-v", "error", "-y", "-i", input, "-af", `asetnsamples=64,aselect='not(${removed})',asetpts=N/SR/TB,atempo=${TEMPO}`, "-b:a", "192k", output]);
+  return (t) => (t - cuts.reduce((sum, [a, b]) => sum + Math.max(0, Math.min(t, b) - a), 0)) / TEMPO;
 };
 
 const short = JSON.parse(readFileSync("content/short.json", "utf8"));
@@ -84,13 +92,11 @@ mkdirSync(SFX, { recursive: true });
 mkdirSync("out", { recursive: true });
 
 const generated = [];
-for (const [i, scene] of short.scenes.entries()) {
+for (const scene of short.scenes) {
   const res = await post(`/text-to-speech/${VOICE_ID}/with-timestamps?output_format=mp3_44100_128`, {
-    text: scene.text,
-    model_id: "eleven_turbo_v2_5",
-    voice_settings: { stability: 0.4, similarity_boost: 0.75, style: 0.15, speed: 1.05 },
-    previous_text: short.scenes[i - 1]?.text,
-    next_text: short.scenes[i + 1]?.text,
+    text: scene.voice ?? scene.text, // `voice` lleva las indicaciones de interpretación: [curious], [shocked]...
+    model_id: "eleven_v3",
+    voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0.4 },
   });
   generated.push(await res.json());
 }

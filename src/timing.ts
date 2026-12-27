@@ -15,3 +15,6 @@ export const at = (scene: number, word: string, occurrence = 0) => {
   if (!hit) throw new Error(`"${word}" no aparece en la escena ${scene + 1}`);
   return Math.round(hit.start * 30);
 };
+
+// Fotograma del vídeo en que empieza cada escena.
+export const sceneStart = (i: number) => scenes.slice(0, i).reduce((sum, scene) => sum + scene.durationInFrames, 0);

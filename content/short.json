@@ -7,13 +7,14 @@
   ],
   "scenes": [
     {
-      "text": "The same ticket. Twenty-nine dollars in cash. Sixty-one on a credit card.",
+      "text": "The same ticket. Twenty-nine dollars in cash. SIXTY-ONE, on a credit card!",
       "keywords": [
         "same",
         "cash",
         "credit",
         "card"
-      ]
+      ],
+      "voice": "[curious] The same ticket. Twenty-nine dollars in cash. [surprised] SIXTY-ONE, on a credit card!"
     },
     {
       "text": "MIT researchers ran a silent auction for sold-out Celtics tickets. Half the bidders had to pay cash. The other half, by card.",
@@ -22,45 +23,51 @@
         "auction",
         "cash",
         "card"
-      ]
+      ],
+      "voice": "[storytelling] MIT researchers ran a silent auction for sold-out Celtics tickets. Half the bidders had to pay cash. [mischievously] The other half, by card."
     },
     {
-      "text": "Same game. Same auction. But on average, the card group bid more than twice as much.",
+      "text": "Same game. Same auction. But on average, the card group bid more than TWICE as much!",
       "keywords": [
         "card",
         "twice"
-      ]
+      ],
+      "voice": "Same game. Same auction. [building excitement] But on average, the card group bid more than TWICE as much!"
     },
     {
-      "text": "The top bidders? Fifty-three dollars in cash. A hundred forty-two by card.",
+      "text": "The top bidders? Fifty-three dollars in cash. A hundred forty-two, by card!",
       "keywords": [
         "top",
         "cash",
         "card"
-      ]
+      ],
+      "voice": "[curious] The top bidders? Fifty-three dollars in cash. [shocked] A hundred forty-two, by card!"
     },
     {
-      "text": "Years later, brain scans showed something stranger. Paying by card fired up the reward system, whatever the price.",
+      "text": "Years later, brain scans showed something stranger. Paying by card fired up the REWARD system, whatever the price.",
       "keywords": [
         "brain",
         "stranger",
         "reward"
-      ]
+      ],
+      "voice": "[intrigued] Years later, brain scans showed something stranger. [excited] Paying by card fired up the REWARD system, whatever the price."
     },
     {
-      "text": "So your card isn't just a way to pay. It may be a push to buy.",
+      "text": "So your card isn't just a way to pay. It may be a PUSH to buy.",
       "keywords": [
         "pay",
         "push",
         "buy"
-      ]
+      ],
+      "voice": "[confident] So your card isn't just a way to pay. [warning] It may be a PUSH to buy."
     },
     {
-      "text": "Before you tap, ask one question. Would I hand over cash for this? If not, you might be paying double, for...",
+      "text": "Before you tap, ask one question. Would I hand over cash for this? If not, you might be paying DOUBLE, for...",
       "keywords": [
         "cash",
         "double"
-      ]
+      ],
+      "voice": "[serious] Before you tap, ask one question. [curious] Would I hand over cash for this? [knowing] If not, you might be paying DOUBLE, for..."
     }
   ],
   "sfx": [
