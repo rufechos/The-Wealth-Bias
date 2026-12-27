@@ -3,7 +3,7 @@ import { interpolate, Sequence, staticFile } from "remotion";
 import timings from "./data/timings.json";
 import { sceneStart } from "./timing";
 
-const BASE = 0.117; // Unos 19 LU por debajo de la voz: acompaña sin tapar las palabras.
+const BASE = 0.076; // Unos 17 LU por debajo de la voz: acompaña sin tapar las palabras.
 const GAP = 1.6; // Sube un poco en los respiros entre frases.
 
 const speech = timings.scenes.flatMap((scene, i) =>
