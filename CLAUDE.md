@@ -13,6 +13,10 @@ Los colores se definen en `src/theme.ts`. Logo en `brand/logo.svg` y banner en `
 - La clave de ElevenLabs está guardada en el entorno de la nube y la inyecta el proxy. En local se usa la variable `ELEVENLABS_API_KEY`.
 
 ## Pipeline por vídeo
+0. **Aprender:** lee `research/learnings.md` y aplica sus reglas. Si hay vídeos en `content/archive/` con más de 72 horas
+   y sin informe en `research/reviews/`, revísalos antes con el agente `analista-resultados`.
+   Aplica como mucho un experimento por vídeo y anótalo en `content/short.json`: `experiment` y `prediction`
+   (retención a 3 s y porcentaje medio visto que esperas).
 1. **Investigación (vidIQ):** outliers >5x de los últimos 7 días sobre "money psychology", "behavioral finance",
    "wealth habits", "hidden economics" y "cognitive biases money". Toma los 3 mejores, analiza transcripciones,
    comentarios y gancho. Elige un tema original que no esté en `research/published-topics.log` y añádelo.
@@ -35,6 +39,7 @@ Los colores se definen en `src/theme.ts`. Logo en `brand/logo.svg` y banner en `
 5. **Publicación:** escribe `out/metadata.json` (`title` de máximo 50 caracteres + #Shorts, `description` de 2 líneas
    con 3-5 hashtags, `tags`). Se programa con vidIQ en el siguiente hueco libre de las 14:00 o 22:00, hora de Madrid.
    vidIQ exige que el usuario apruebe cada borrador antes de programarlo.
-   Registra fecha, título, tema, hora y URL en `out/production-history.log`.
+   Registra fecha, título, tema, hora y URL en `out/production-history.log`
+   y ejecuta `node scripts/archive-short.mjs <youtubeId> <fecha ISO>` antes de empezar otro vídeo.
 
 En lotes, cada vídeo trata un tema distinto y ocupa el siguiente hueco. Haz commit al terminar cada vídeo.
