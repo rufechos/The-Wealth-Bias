@@ -4,12 +4,17 @@ import { staticFile } from "remotion";
 // Identidad del canal: negro carbón, blanco y verde esmeralda (igual que el logo).
 export const C = {
   ink: "#090A0F",
-  inkSoft: "#10261F",
-  line: "#1C5A47",
+  night: "#14203A",
+  slate: "#232838",
   paper: "#FFFFFF",
+  mint: "#C9F7E1",
   accent: "#10B981",
   gain: "#10B981",
+  deep: "#0A7A56",
   loss: "#FF6250",
+  lossDeep: "#D63F30",
+  ball: "#F28C38",
+  word: "#FFD23F", // Palabra clave de los subtítulos: se lee sobre cualquier escenario.
 } as const;
 
 export const DISPLAY = "Archivo Black";

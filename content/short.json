@@ -6,16 +6,78 @@
     "Banker et al. (2021), Neural mechanisms of credit card spending, Scientific Reports (exploratorio, n=28): https://www.nature.com/articles/s41598-021-83488-3"
   ],
   "scenes": [
-    { "text": "The same ticket. Twenty-nine dollars in cash. Sixty-one on a credit card.", "keywords": ["same", "cash", "credit", "card"] },
-    { "text": "MIT researchers ran a silent auction for sold-out Celtics tickets. Half the bidders had to pay cash. The other half, by card.", "keywords": ["mit", "auction", "cash", "card"] },
-    { "text": "Same game. Same auction. But on average, the card group bid more than twice as much.", "keywords": ["card", "twice"] },
-    { "text": "Years later, brain scans showed something stranger. Paying by card fired up the reward system, whatever the price.", "keywords": ["brain", "stranger", "reward"] },
-    { "text": "So your card isn't just a way to pay. It may be a push to buy.", "keywords": ["pay", "push", "buy"] },
-    { "text": "Before you tap, ask one question. Would I hand over cash for this? If not, you might be paying double, for...", "keywords": ["cash", "double"] }
+    {
+      "text": "The same ticket. Twenty-nine dollars in cash. Sixty-one on a credit card.",
+      "keywords": [
+        "same",
+        "cash",
+        "credit",
+        "card"
+      ]
+    },
+    {
+      "text": "MIT researchers ran a silent auction for sold-out Celtics tickets. Half the bidders had to pay cash. The other half, by card.",
+      "keywords": [
+        "mit",
+        "auction",
+        "cash",
+        "card"
+      ]
+    },
+    {
+      "text": "Same game. Same auction. But on average, the card group bid more than twice as much.",
+      "keywords": [
+        "card",
+        "twice"
+      ]
+    },
+    {
+      "text": "The top bidders? Fifty-three dollars in cash. A hundred forty-two by card.",
+      "keywords": [
+        "top",
+        "cash",
+        "card"
+      ]
+    },
+    {
+      "text": "Years later, brain scans showed something stranger. Paying by card fired up the reward system, whatever the price.",
+      "keywords": [
+        "brain",
+        "stranger",
+        "reward"
+      ]
+    },
+    {
+      "text": "So your card isn't just a way to pay. It may be a push to buy.",
+      "keywords": [
+        "pay",
+        "push",
+        "buy"
+      ]
+    },
+    {
+      "text": "Before you tap, ask one question. Would I hand over cash for this? If not, you might be paying double, for...",
+      "keywords": [
+        "cash",
+        "double"
+      ]
+    }
   ],
   "sfx": [
-    { "name": "whoosh", "prompt": "subtle modern whoosh", "seconds": 0.6 },
-    { "name": "pop", "prompt": "soft digital pop", "seconds": 0.5 },
-    { "name": "gavel", "prompt": "single wooden auction gavel hit, dry, close", "seconds": 0.6 }
+    {
+      "name": "whoosh",
+      "prompt": "subtle modern whoosh",
+      "seconds": 0.6
+    },
+    {
+      "name": "pop",
+      "prompt": "soft digital pop",
+      "seconds": 0.5
+    },
+    {
+      "name": "gavel",
+      "prompt": "single wooden auction gavel hit, dry, close",
+      "seconds": 0.6
+    }
   ]
 }

@@ -3,8 +3,8 @@
   "scenes": [
     {
       "audio": "audio/scene-1.mp3",
-      "seconds": 5.851429,
-      "durationInFrames": 176,
+      "seconds": 4.440816,
+      "durationInFrames": 134,
       "keywords": [
         "same",
         "cash",
@@ -15,69 +15,69 @@
         {
           "text": "The",
           "start": 0,
-          "end": 0.163
+          "end": 0.0738571
         },
         {
           "text": "same",
-          "start": 0.232,
-          "end": 0.511
+          "start": 0.14385710000000002,
+          "end": 0.4218571
         },
         {
           "text": "ticket.",
-          "start": 0.557,
-          "end": 1.057
+          "start": 0.4688571,
+          "end": 0.9245351
         },
         {
           "text": "Twenty-nine",
-          "start": 1.382,
-          "end": 1.985
+          "start": 0.9466751000000001,
+          "end": 1.4806751
         },
         {
           "text": "dollars",
-          "start": 2.02,
-          "end": 2.345
+          "start": 1.5146751000000003,
+          "end": 1.8056751000000002
         },
         {
           "text": "in",
-          "start": 2.392,
-          "end": 2.461
+          "start": 1.8516751,
+          "end": 1.9096751000000003
         },
         {
           "text": "cash.",
-          "start": 2.519,
-          "end": 3.077
+          "start": 1.9676751000000001,
+          "end": 2.5812751
         },
         {
           "text": "Sixty-one",
-          "start": 3.68,
-          "end": 4.412
+          "start": 2.7198151000000004,
+          "end": 3.4628151000000003
         },
         {
           "text": "on",
-          "start": 4.447,
-          "end": 4.516
+          "start": 3.4968151,
+          "end": 3.5668151000000003
         },
         {
           "text": "a",
-          "start": 4.563,
-          "end": 4.586
+          "start": 3.6138151,
+          "end": 3.6368151000000006
         },
         {
           "text": "credit",
-          "start": 4.644,
-          "end": 4.923
+          "start": 3.6828151,
+          "end": 3.9728151
         },
         {
           "text": "card.",
-          "start": 4.946,
-          "end": 5.805
+          "start": 4.0198151,
+          "end": 4.3943651
         }
       ]
     },
     {
       "audio": "audio/scene-2.mp3",
-      "seconds": 8.385306,
-      "durationInFrames": 252,
+      "seconds": 7.288163,
+      "durationInFrames": 219,
       "keywords": [
         "mit",
         "auction",
@@ -88,119 +88,119 @@
         {
           "text": "MIT",
           "start": 0,
-          "end": 0.43
+          "end": 0.418
         },
         {
           "text": "researchers",
           "start": 0.557,
-          "end": 1.161
+          "end": 1.115
         },
         {
           "text": "ran",
-          "start": 1.219,
-          "end": 1.358
+          "start": 1.173,
+          "end": 1.324
         },
         {
           "text": "a",
-          "start": 1.405,
-          "end": 1.428
+          "start": 1.37,
+          "end": 1.393
         },
         {
           "text": "silent",
-          "start": 1.486,
-          "end": 1.834
+          "start": 1.451,
+          "end": 1.788
         },
         {
           "text": "auction",
-          "start": 1.869,
-          "end": 2.171
+          "start": 1.823,
+          "end": 2.101
         },
         {
           "text": "for",
-          "start": 2.229,
-          "end": 2.345
+          "start": 2.159,
+          "end": 2.264
         },
         {
           "text": "sold-out",
-          "start": 2.415,
-          "end": 2.81
+          "start": 2.334,
+          "end": 2.752
         },
         {
           "text": "Celtics",
-          "start": 2.856,
-          "end": 3.228
+          "start": 2.798,
+          "end": 3.181
         },
         {
           "text": "tickets.",
-          "start": 3.262,
-          "end": 3.831
+          "start": 3.216,
+          "end": 3.68787
         },
         {
           "text": "Half",
-          "start": 4.075,
-          "end": 4.296
+          "start": 3.73875,
+          "end": 3.9587499999999998
         },
         {
           "text": "the",
-          "start": 4.354,
-          "end": 4.423
+          "start": 4.01675,
+          "end": 4.08675
         },
         {
           "text": "bidders",
-          "start": 4.458,
-          "end": 4.714
+          "start": 4.156750000000001,
+          "end": 4.550750000000001
         },
         {
           "text": "had",
-          "start": 4.76,
-          "end": 4.876
+          "start": 4.620749999999999,
+          "end": 4.806750000000001
         },
         {
           "text": "to",
-          "start": 4.899,
-          "end": 4.946
+          "start": 4.841749999999999,
+          "end": 4.8877500000000005
         },
         {
           "text": "pay",
-          "start": 4.992,
-          "end": 5.12
+          "start": 4.93375,
+          "end": 5.07375
         },
         {
           "text": "cash.",
-          "start": 5.19,
-          "end": 5.724
+          "start": 5.1427499999999995,
+          "end": 5.605649999999999
         },
         {
           "text": "The",
-          "start": 6.165,
-          "end": 6.293
+          "start": 5.625769999999999,
+          "end": 5.753769999999999
         },
         {
           "text": "other",
-          "start": 6.362,
-          "end": 6.571
+          "start": 5.823769999999998,
+          "end": 5.997769999999999
         },
         {
           "text": "half,",
-          "start": 6.629,
-          "end": 7.047
+          "start": 6.055769999999999,
+          "end": 6.416419999999999
         },
         {
           "text": "by",
-          "start": 7.326,
-          "end": 7.488
+          "start": 6.533529999999999,
+          "end": 6.695529999999998
         },
         {
           "text": "card.",
-          "start": 7.558,
-          "end": 8.359
+          "start": 6.788529999999998,
+          "end": 7.240819999999999
         }
       ]
     },
     {
       "audio": "audio/scene-3.mp3",
-      "seconds": 6.034286,
-      "durationInFrames": 182,
+      "seconds": 4.91102,
+      "durationInFrames": 148,
       "keywords": [
         "card",
         "twice"
@@ -209,89 +209,161 @@
         {
           "text": "Same",
           "start": 0,
-          "end": 0.279
+          "end": 0.325
         },
         {
           "text": "game.",
-          "start": 0.313,
-          "end": 0.72
+          "start": 0.36,
+          "end": 0.799048
         },
         {
           "text": "Same",
-          "start": 1.103,
-          "end": 1.347
+          "start": 0.9031480000000001,
+          "end": 1.181148
         },
         {
           "text": "auction.",
-          "start": 1.382,
-          "end": 1.881
+          "start": 1.216148,
+          "end": 1.736508
         },
         {
           "text": "But",
-          "start": 2.322,
-          "end": 2.473
+          "start": 1.736508,
+          "end": 1.8900679999999996
         },
         {
           "text": "on",
-          "start": 2.519,
-          "end": 2.612
+          "start": 1.9370679999999998,
+          "end": 2.030068
         },
         {
           "text": "average,",
-          "start": 2.694,
-          "end": 3.146
+          "start": 2.123068,
+          "end": 2.564068
         },
         {
           "text": "the",
-          "start": 3.17,
-          "end": 3.239
+          "start": 2.5870679999999995,
+          "end": 2.6800679999999995
         },
         {
           "text": "card",
-          "start": 3.309,
-          "end": 3.576
+          "start": 2.7891779999999997,
+          "end": 3.1261780000000003
         },
         {
           "text": "group",
-          "start": 3.611,
-          "end": 3.855
+          "start": 3.160178,
+          "end": 3.4161780000000004
         },
         {
           "text": "bid",
-          "start": 3.936,
-          "end": 4.122
+          "start": 3.4741779999999993,
+          "end": 3.660178
         },
         {
           "text": "more",
-          "start": 4.191,
-          "end": 4.331
+          "start": 3.718178,
+          "end": 3.880178
         },
         {
           "text": "than",
-          "start": 4.354,
-          "end": 4.47
+          "start": 3.915178,
+          "end": 4.031178
         },
         {
           "text": "twice",
-          "start": 4.493,
-          "end": 4.76
+          "start": 4.066178,
+          "end": 4.345178
         },
         {
           "text": "as",
-          "start": 4.783,
-          "end": 4.853
+          "start": 4.3681779999999995,
+          "end": 4.438178
         },
         {
           "text": "much.",
-          "start": 4.911,
-          "end": 5.991
+          "start": 4.496178,
+          "end": 4.8691379999999995
         }
       ]
     },
     {
       "audio": "audio/scene-4.mp3",
-      "seconds": 7.235918,
-      "durationInFrames": 218,
+      "seconds": 4.597551,
+      "durationInFrames": 138,
+      "keywords": [
+        "top",
+        "cash",
+        "card"
+      ],
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.0849229
+        },
+        {
+          "text": "top",
+          "start": 0.1429229,
+          "end": 0.3749229
+        },
+        {
+          "text": "bidders?",
+          "start": 0.4329229,
+          "end": 0.9330159
+        },
+        {
+          "text": "Fifty-three",
+          "start": 0.9998559,
+          "end": 1.5338559
+        },
+        {
+          "text": "dollars",
+          "start": 1.5688559,
+          "end": 1.8818559000000001
+        },
+        {
+          "text": "in",
+          "start": 1.9288558999999998,
+          "end": 1.9978559000000002
+        },
+        {
+          "text": "cash.",
+          "start": 2.0558559,
+          "end": 2.6279159
+        },
+        {
+          "text": "A",
+          "start": 2.6543159,
+          "end": 2.7353159
+        },
+        {
+          "text": "hundred",
+          "start": 2.8163158999999998,
+          "end": 3.0833159
+        },
+        {
+          "text": "forty-two",
+          "start": 3.1533159,
+          "end": 3.8033159000000003
+        },
+        {
+          "text": "by",
+          "start": 3.9463058999999996,
+          "end": 4.107465899999999
+        },
+        {
+          "text": "card.",
+          "start": 4.1774659,
+          "end": 4.561585899999999
+        }
+      ]
+    },
+    {
+      "audio": "audio/scene-5.mp3",
+      "seconds": 6.50449,
+      "durationInFrames": 196,
       "keywords": [
         "brain",
         "stranger",
@@ -305,95 +377,95 @@
         },
         {
           "text": "later,",
-          "start": 0.383,
-          "end": 0.627
+          "start": 0.395,
+          "end": 0.685
         },
         {
           "text": "brain",
-          "start": 0.662,
-          "end": 0.859
+          "start": 0.72,
+          "end": 0.998
         },
         {
           "text": "scans",
-          "start": 0.906,
-          "end": 1.219
+          "start": 1.045,
+          "end": 1.393
         },
         {
           "text": "showed",
-          "start": 1.254,
-          "end": 1.486
+          "start": 1.428,
+          "end": 1.683
         },
         {
           "text": "something",
-          "start": 1.533,
-          "end": 1.823
+          "start": 1.73,
+          "end": 2.067
         },
         {
           "text": "stranger.",
-          "start": 1.869,
-          "end": 2.485
+          "start": 2.136,
+          "end": 2.7744
         },
         {
           "text": "Paying",
-          "start": 2.995,
-          "end": 3.309
+          "start": 2.79481,
+          "end": 3.1318099999999998
         },
         {
           "text": "by",
-          "start": 3.367,
-          "end": 3.483
+          "start": 3.21281,
+          "end": 3.38681
         },
         {
           "text": "card",
-          "start": 3.553,
-          "end": 3.889
+          "start": 3.47981,
+          "end": 3.8168100000000003
         },
         {
           "text": "fired",
-          "start": 3.947,
-          "end": 4.238
+          "start": 3.93281,
+          "end": 4.26981
         },
         {
           "text": "up",
-          "start": 4.261,
-          "end": 4.342
+          "start": 4.30381,
+          "end": 4.38581
         },
         {
           "text": "the",
-          "start": 4.389,
-          "end": 4.458
+          "start": 4.44381,
+          "end": 4.51281
         },
         {
           "text": "reward",
-          "start": 4.528,
-          "end": 4.899
+          "start": 4.58281,
+          "end": 4.94281
         },
         {
           "text": "system,",
-          "start": 4.946,
-          "end": 5.492
+          "start": 5.0008099999999995,
+          "end": 5.50113
         },
         {
           "text": "whatever",
-          "start": 5.666,
-          "end": 5.991
+          "start": 5.5633,
+          "end": 5.9003
         },
         {
           "text": "the",
-          "start": 6.026,
-          "end": 6.095
+          "start": 5.9353,
+          "end": 6.0043
         },
         {
           "text": "price.",
-          "start": 6.13,
-          "end": 7.198
+          "start": 6.0512999999999995,
+          "end": 6.4693
         }
       ]
     },
     {
-      "audio": "audio/scene-5.mp3",
-      "seconds": 4.545306,
-      "durationInFrames": 137,
+      "audio": "audio/scene-6.mp3",
+      "seconds": 3.291429,
+      "durationInFrames": 99,
       "keywords": [
         "pay",
         "push",
@@ -403,89 +475,89 @@
         {
           "text": "So",
           "start": 0,
-          "end": 0.163
+          "end": 0.174
         },
         {
           "text": "your",
-          "start": 0.221,
-          "end": 0.337
+          "start": 0.232,
+          "end": 0.348
         },
         {
           "text": "card",
-          "start": 0.383,
-          "end": 0.604
+          "start": 0.395,
+          "end": 0.627
         },
         {
           "text": "isn't",
-          "start": 0.65,
-          "end": 0.859
+          "start": 0.673,
+          "end": 0.871
         },
         {
           "text": "just",
-          "start": 0.906,
-          "end": 1.091
+          "start": 0.917,
+          "end": 1.08
         },
         {
           "text": "a",
-          "start": 1.138,
-          "end": 1.161
+          "start": 1.126,
+          "end": 1.149
         },
         {
           "text": "way",
-          "start": 1.207,
-          "end": 1.312
+          "start": 1.196,
+          "end": 1.324
         },
         {
           "text": "to",
-          "start": 1.358,
-          "end": 1.405
+          "start": 1.37,
+          "end": 1.416
         },
         {
           "text": "pay.",
           "start": 1.474,
-          "end": 1.962
+          "end": 1.8775300000000001
         },
         {
           "text": "It",
-          "start": 2.241,
-          "end": 2.38
+          "start": 1.89689,
+          "end": 2.03589
         },
         {
           "text": "may",
-          "start": 2.426,
-          "end": 2.543
+          "start": 2.08189,
+          "end": 2.20989
         },
         {
           "text": "be",
-          "start": 2.589,
-          "end": 2.694
+          "start": 2.26789,
+          "end": 2.34889
         },
         {
           "text": "a",
-          "start": 2.717,
-          "end": 2.752
+          "start": 2.38389,
+          "end": 2.41889
         },
         {
           "text": "push",
-          "start": 2.798,
-          "end": 3.007
+          "start": 2.46489,
+          "end": 2.69789
         },
         {
           "text": "to",
-          "start": 3.065,
-          "end": 3.123
+          "start": 2.76689,
+          "end": 2.82489
         },
         {
           "text": "buy.",
-          "start": 3.193,
-          "end": 4.505
+          "start": 2.89489,
+          "end": 3.24102
         }
       ]
     },
     {
-      "audio": "audio/scene-6.mp3",
-      "seconds": 6.922449,
-      "durationInFrames": 208,
+      "audio": "audio/scene-7.mp3",
+      "seconds": 5.564082,
+      "durationInFrames": 167,
       "keywords": [
         "cash",
         "double"
@@ -494,107 +566,107 @@
         {
           "text": "Before",
           "start": 0,
-          "end": 0.337
+          "end": 0.16265079000000005
         },
         {
           "text": "you",
-          "start": 0.372,
-          "end": 0.453
+          "start": 0.18565079,
+          "end": 0.25565079
         },
         {
           "text": "tap,",
-          "start": 0.522,
-          "end": 0.987
+          "start": 0.34765079000000004,
+          "end": 0.8006507900000001
         },
         {
           "text": "ask",
-          "start": 1.033,
-          "end": 1.393
+          "start": 0.84765079,
+          "end": 1.11465079
         },
         {
           "text": "one",
-          "start": 1.44,
-          "end": 1.579
+          "start": 1.18365079,
+          "end": 1.33465079
         },
         {
           "text": "question.",
-          "start": 1.625,
-          "end": 2.264
+          "start": 1.38165079,
+          "end": 1.9131307899999999
         },
         {
           "text": "Would",
-          "start": 2.543,
-          "end": 2.728
+          "start": 1.92671079,
+          "end": 2.1017107900000003
         },
         {
           "text": "I",
-          "start": 2.775,
-          "end": 2.798
+          "start": 2.13571079,
+          "end": 2.15971079
         },
         {
           "text": "hand",
-          "start": 2.879,
-          "end": 3.065
+          "start": 2.22871079,
+          "end": 2.36871079
         },
         {
           "text": "over",
-          "start": 3.123,
-          "end": 3.274
+          "start": 2.42671079,
+          "end": 2.5777107900000003
         },
         {
           "text": "cash",
-          "start": 3.344,
-          "end": 3.692
+          "start": 2.62371079,
+          "end": 2.90271079
         },
         {
           "text": "for",
-          "start": 3.75,
-          "end": 3.855
+          "start": 2.92571079,
+          "end": 3.02971079
         },
         {
           "text": "this?",
-          "start": 3.901,
-          "end": 4.365
+          "start": 3.07671079,
+          "end": 3.41406079
         },
         {
           "text": "If",
-          "start": 4.609,
-          "end": 4.76
+          "start": 3.4570807900000005,
+          "end": 3.6080807900000003
         },
         {
           "text": "not,",
-          "start": 4.876,
-          "end": 5.224
+          "start": 3.6890807899999998,
+          "end": 4.026080790000001
         },
         {
           "text": "you",
-          "start": 5.271,
-          "end": 5.375
+          "start": 4.09608079,
+          "end": 4.20008079
         },
         {
           "text": "might",
-          "start": 5.422,
-          "end": 5.573
+          "start": 4.247080790000001,
+          "end": 4.398080790000001
         },
         {
           "text": "be",
-          "start": 5.596,
-          "end": 5.666
+          "start": 4.4320807900000005,
+          "end": 4.51408079
         },
         {
           "text": "paying",
-          "start": 5.712,
-          "end": 5.933
+          "start": 4.560080790000001,
+          "end": 4.80408079
         },
         {
           "text": "double,",
-          "start": 5.991,
-          "end": 6.281
+          "start": 4.86208079,
+          "end": 5.164080790000001
         },
         {
           "text": "for...",
-          "start": 6.304,
-          "end": 6.873
+          "start": 5.199080790000001,
+          "end": 5.53320079
         }
       ]
     }

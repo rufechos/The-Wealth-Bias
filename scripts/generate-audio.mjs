@@ -18,6 +18,8 @@ const VOICE_ID = "nPczCjzI2devNBz1zQrb"; // Brian
 const API = "https://api.elevenlabs.io/v1";
 const AUDIO = "public/audio";
 const SFX = `${AUDIO}/sfx`;
+const MAX_PAUSE = 0.12; // Segundos: toda pausa más larga se recorta a esto.
+const TAIL = 0.05; // Silencio que queda al final de cada escena.
 
 const post = async (path, body) => {
   const res = await fetch(`${API}${path}`, {
@@ -54,15 +56,39 @@ const toWords = ({ characters, character_start_times_seconds: s, character_end_t
   return words;
 };
 
+const silences = (file) => {
+  const { stderr } = spawnSync("ffmpeg", ["-hide_banner", "-i", file, "-af", `silencedetect=noise=-38dB:d=${TAIL}`, "-f", "null", "-"]);
+  const log = stderr.toString();
+  const starts = [...log.matchAll(/silence_start: ([\d.-]+)/g)].map((m) => Math.max(0, Number(m[1])));
+  const ends = [...log.matchAll(/silence_end: ([\d.]+)/g)].map((m) => Number(m[1]));
+  return starts.map((start, i) => [start, ends[i] ?? Infinity]);
+};
+
+// Recorta los silencios y devuelve una función que traslada los tiempos originales a los nuevos.
+const tighten = (input, output) => {
+  const total = probe(input);
+  const cuts = silences(input).flatMap(([start, rawEnd]) => {
+    const end = Math.min(rawEnd, total);
+    const keep = start < 0.05 ? 0 : total - end < 0.15 ? TAIL : MAX_PAUSE;
+    if (end - start <= keep) return [];
+    // El final de la escena se corta entero; en el resto se reparte la pausa a ambos lados.
+    return keep === MAX_PAUSE ? [[start + keep / 2, end - keep / 2]] : keep ? [[start + keep, total]] : [[start, end]];
+  });
+  const removed = cuts.map(([a, b]) => `between(t,${a.toFixed(4)},${b.toFixed(4)})`).join("+") || "0";
+  execFileSync("ffmpeg", ["-v", "error", "-y", "-i", input, "-af", `asetnsamples=64,aselect='not(${removed})',asetpts=N/SR/TB`, "-b:a", "192k", output]);
+  return (t) => t - cuts.reduce((sum, [a, b]) => sum + Math.max(0, Math.min(t, b) - a), 0);
+};
+
 const short = JSON.parse(readFileSync("content/short.json", "utf8"));
 mkdirSync(SFX, { recursive: true });
+mkdirSync("out", { recursive: true });
 
 const generated = [];
 for (const [i, scene] of short.scenes.entries()) {
   const res = await post(`/text-to-speech/${VOICE_ID}/with-timestamps?output_format=mp3_44100_128`, {
     text: scene.text,
     model_id: "eleven_turbo_v2_5",
-    voice_settings: { stability: 0.4, similarity_boost: 0.75, style: 0.15 },
+    voice_settings: { stability: 0.4, similarity_boost: 0.75, style: 0.15, speed: 1.05 },
     previous_text: short.scenes[i - 1]?.text,
     next_text: short.scenes[i + 1]?.text,
   });
@@ -74,14 +100,16 @@ for (const f of readdirSync(AUDIO)) if (f.endsWith(".mp3")) rmSync(`${AUDIO}/${f
 
 const scenes = generated.map((g, i) => {
   const name = `scene-${i + 1}.mp3`;
-  writeFileSync(`${AUDIO}/${name}`, Buffer.from(g.audio_base64, "base64"));
+  const raw = `out/raw-${name}`;
+  writeFileSync(raw, Buffer.from(g.audio_base64, "base64"));
+  const move = tighten(raw, `${AUDIO}/${name}`);
   const seconds = probe(`${AUDIO}/${name}`);
   return {
     audio: `audio/${name}`,
     seconds,
     durationInFrames: Math.ceil(seconds * FPS),
     keywords: short.scenes[i].keywords,
-    words: toWords(g.alignment),
+    words: toWords(g.alignment).map((w) => ({ ...w, start: move(w.start), end: move(w.end) })),
   };
 });
 

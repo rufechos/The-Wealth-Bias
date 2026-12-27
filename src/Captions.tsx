@@ -33,8 +33,6 @@ export const Captions: React.FC<{ words: Word[]; keywords: string[] }> = ({ word
   const block = blocks[Math.max(0, index)];
   if (!block) return null;
 
-  const blockFrame = frame - block[0].start * fps;
-
   return (
     <div
       style={{
@@ -49,21 +47,22 @@ export const Captions: React.FC<{ words: Word[]; keywords: string[] }> = ({ word
         lineHeight: 1.12,
         textTransform: "uppercase",
         textAlign: "center",
-        WebkitTextStroke: `16px ${C.ink}`,
+        WebkitTextStroke: `22px ${C.ink}`,
         paintOrder: "stroke fill",
-        scale: interpolate(blockFrame, [0, 6], [0.86, 1], {
-          extrapolateLeft: "clamp",
-          extrapolateRight: "clamp",
-          easing: Easing.out(Easing.back(2)),
-        }),
       }}
     >
       {block.map((word) => (
         <span
           key={word.start}
           style={{
-            color: keywords.includes(clean(word.text)) ? C.accent : C.paper,
-            opacity: t >= word.start ? 1 : 0.45,
+            display: "inline-block",
+            color: keywords.includes(clean(word.text)) ? C.word : C.paper,
+            opacity: t >= word.start ? 1 : 0,
+            scale: interpolate(frame - word.start * fps, [0, 5], [0.6, 1], {
+              extrapolateLeft: "clamp",
+              extrapolateRight: "clamp",
+              easing: Easing.out(Easing.back(2.5)),
+            }),
           }}
         >
           {word.text.replace(/,$/, "")}
