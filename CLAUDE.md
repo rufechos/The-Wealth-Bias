@@ -6,7 +6,7 @@ stability 0.40, similarity_boost 0.75, style 0.15.
 
 ## Identidad
 Fondo `#090A0F`, blanco `#FFFFFF`, esmeralda `#10B981` (ganancias y palabras clave), rojo `#FF6250` solo para pérdidas.
-Los colores se definen en `src/theme.ts`. Logo en `brand/logo.svg`; `npm run logo` regenera los PNG.
+Los colores se definen en `src/theme.ts`. Logo en `brand/logo.svg` y banner en `brand/banner.html`; `npm run brand` regenera los PNG.
 
 ## Seguridad
 - Ninguna clave, token ni contraseña entra en el repositorio, los commits o los registros.
