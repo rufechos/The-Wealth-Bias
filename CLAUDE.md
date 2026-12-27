@@ -40,6 +40,12 @@ Todo se hace en una sesión semanal, los lunes. Máximo 30 créditos por semana;
 YouTube no monetiza a "personas" de IA que se presentan como expertos y aconsejan sobre finanzas. El narrador nunca se
 presenta como asesor ni dice qué comprar o en qué invertir: contamos comportamiento, estudios e historias, con fuentes.
 
+## API oficial de YouTube (`scripts/youtube.mjs`, gratis)
+Si existen las variables `YT_CLIENT_ID`, `YT_CLIENT_SECRET` y la que indica `channel.json`, úsala en lugar de vidIQ para publicar y leer
+datos: `whoami`, `upload --private | --public | --at FECHA` (con `--dry-run` para revisar), `stats` y `retention`.
+- Publica solo con la aprobación expresa del usuario para ese vídeo, su canal y su hora. No cambies `channelId` para saltarte el control de canal.
+- Nunca muestres ni guardes el contenido de esas variables. Si una subida falla a medias, comprueba el canal antes de repetirla.
+
 ## Pipeline por vídeo
 0. **Aprender:** lee `research/learnings.md` y aplica sus reglas. Una vez por semana, el agente
    `analista-resultados` revisa los vídeos de `content/archive/` con más de 72 horas.
