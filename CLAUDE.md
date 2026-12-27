@@ -29,7 +29,7 @@ Los colores se definen en `src/theme.ts`. Logo en `brand/logo.svg` y banner en `
      Cada plano lleva movimiento de cámara y una acción sincronizada con la voz mediante `at(escena, "palabra")`.
    - Cada escena va dentro de `<BrandLayout>`; entre escenas, transiciones `slide` o `wipe` de 8 fotogramas.
      Lo importante, entre y=200 e y=1080.
-   - Efectos con `<Sfx>` (volumen 0.3); voz a 1.0. Música en `public/audio/music/bed.mp3`, unos 17 LU por debajo de la voz (`src/Music.tsx`):
+   - Efectos con `<Sfx>` (volumen 0.3); voz a 1.0. Música en `public/audio/music/bed.mp3`, unos 10 LU por debajo (el usuario no la oía a 17) de la voz (`src/Music.tsx`):
      intriga de documental de investigación, tono menor, tictac y cuerdas tensas; nada alegre ni juguetón. El último plano repite el primero para cerrar el bucle.
    - `npm run lint`, borrador con `--scale=0.25`, revisa fotogramas y después `npm run render` (volumen a -14 LUFS).
 5. **Publicación:** escribe `out/metadata.json` (`title` de máximo 50 caracteres + #Shorts, `description` de 2 líneas
