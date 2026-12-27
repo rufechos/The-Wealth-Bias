@@ -1,26 +1,23 @@
 # The Wealth Bias
 
-Shorts en inglés (EE. UU., Reino Unido, Canadá, Australia). **Objetivo: maximizar la viralidad, sin límite de tema.**
-El usuario no quiere restringirse a finanzas ni búsquedas sesgadas. La guía es `research/estrategia-viral.md`; si contradice
-al resto de este archivo en tema, duración, número de palabras o estructura, manda ella.
+Shorts en inglés sobre **psicología del dinero, sesgos y economía oculta** (EE. UU., Reino Unido, Canadá, Australia).
+Documental animado con voz de Brian e intriga. La comedia de miedos vive en otro proyecto, `why-so-scared`: no la mezcles aquí.
 Formato: 1080x1920, 30 fps, 35-55 s. Voz: Brian (`nPczCjzI2devNBz1zQrb`), `eleven_v3`,
 stability 0.5, similarity_boost 0.75, style 0.4, acelerada x1,1. El usuario pidió una voz con subidas y bajadas, no plana.
 
 ## Voces aprobadas por el usuario
 Todas con `eleven_v3`, stability 0.5, similarity_boost 0.75, style 0.4, aceleradas x1,1. Se eligen con `speaker` en `content/short.json`.
-- **Comedia ("Why are we scared of...?"):** `you` = Liam (`TX3LPaxmHKxFdv7VOQHJ`), narrador con descaro; `dark` = Callum
-  (`N2lVS1w4EtoT3dr4eOWO`), el miedo de turno, que empieza amenazando y acaba asustado. No las cambies sin preguntar.
-- **Documental y "What if":** `brian` = Brian (`nPczCjzI2devNBz1zQrb`).
+- **Documental:** `brian` = Brian (`nPczCjzI2devNBz1zQrb`).
 
 ## Sonido
 - Efectos: primero `earshot` (`.venv/bin/earshot make "a creaky door" -o public/audio/sfx/<tema>/creak.wav --mono`), uso comercial
   libre. Lee su respuesta: si dice "makes no X" o "the pick is a guess", usa ElevenLabs. Se instala con `scripts/setup-sound.sh`.
 - `real-sfx` es el apoyo si el usuario aporta grabaciones propias (solo CC0: el repositorio es público).
 - Cada efecto va en el fotograma de la acción que lo provoca (lista `SOUNDS` de `src/ViralShort.tsx`).
-- Música por formato en `public/audio/music/`: `bed` (intriga, documental) y `spooky-comedy` (comedia de miedos). Reutilízala.
+- Música: `public/audio/music/bed.mp3` (intriga). Reutilízala.
 
 ## Animación
-- Personajes fijos: `Person` con gorro de dormir verde (`cap`) y `Fear` (el miedo de turno), con boca sincronizada (`mouth`).
+- Personajes de `src/art/Person.tsx`, con boca sincronizada (`mouth`).
 - Cada movimiento lo provoca el anterior y cada corte continúa la dirección del plano previo.
 
 ## Identidad
@@ -49,7 +46,7 @@ presenta como asesor ni dice qué comprar o en qué invertir: contamos comportam
    Aplica como mucho un experimento por vídeo y anótalo en `content/short.json`: `experiment` y `prediction`
    (retención a 3 s y porcentaje medio visto que esperas).
 1. **Investigación (vidIQ, solo en la sesión semanal; a diario se usa `research/topic-queue.md`):** outliers recientes de canales pequeños,
-   sin tema ni nicho, clasificados por formato. Analiza los mejores y su gancho; pide
+   con formatos que se puedan llevar al dinero y la psicología. Analiza los mejores y su gancho; pide
    transcripciones y comentarios solo si cabe en el presupuesto. Elige un tema original que no esté en `research/published-topics.log` y añádelo.
 2. **Guion:** 90-120 palabras en 5-7 escenas de 4-8 s. Gancho contraintuitivo en los 2 primeros segundos, sin saludos,
    frases cortas y final en bucle. Comprueba con una fuente las cifras y estudios que cites. Escríbelo en `content/short.json`:

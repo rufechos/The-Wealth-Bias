@@ -1,199 +1,90 @@
 {
-  "id": "scared-of-the-dark",
-  "format": "por-que-nos-da-miedo",
-  "experiment": "Formato de miedos con humor y dos voces, frente al documental del primer vídeo",
-  "prediction": {
-    "retencion_3s": 80,
-    "porcentaje_medio_visto": 85
-  },
+  "id": "credit-card-premium",
+  "sources": [
+    "Prelec & Simester (2001), Always Leave Home Without It, Marketing Letters. Medias de 29 $ y 61 $: https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/5cc52570803b6e1bbea64585acdce779_redblack20copy.pdf",
+    "Subasta de entradas: https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending",
+    "Banker et al. (2021), Neural mechanisms of credit card spending, Scientific Reports (exploratorio, n=28): https://www.nature.com/articles/s41598-021-83488-3"
+  ],
   "scenes": [
     {
-      "speaker": "you",
-      "voice": "[amused, fast] Why are we even scared of the dark? It's just a room... that didn't pay its electric bill!",
-      "text": "Why are we even scared of the dark? It's just a room... that didn't pay its electric bill!",
+      "text": "The same ticket. Twenty-nine dollars in cash. SIXTY-ONE, on a credit card!",
       "keywords": [
-        "dark",
-        "watching",
-        "what",
-        "sleep",
-        "bathroom",
-        "rent",
-        "ankle",
-        "light",
-        "scared",
-        "something"
-      ]
+        "same",
+        "cash",
+        "credit",
+        "card"
+      ],
+      "voice": "[curious] The same ticket. Twenty-nine dollars in cash. [surprised] SIXTY-ONE, on a credit card!"
     },
     {
-      "speaker": "dark",
-      "voice": "[whispers menacingly] I am watching you...",
-      "text": "I am watching you...",
+      "text": "MIT researchers ran a silent auction for sold-out Celtics tickets. Half the bidders had to pay cash. The other half, by card.",
       "keywords": [
-        "dark",
-        "watching",
-        "what",
-        "sleep",
-        "bathroom",
-        "rent",
-        "ankle",
-        "light",
-        "scared",
-        "something"
-      ]
+        "mit",
+        "auction",
+        "cash",
+        "card"
+      ],
+      "voice": "[storytelling] MIT researchers ran a silent auction for sold-out Celtics tickets. Half the bidders had to pay cash. [mischievously] The other half, by card."
     },
     {
-      "speaker": "you",
-      "voice": "[laughs] With WHAT? It's pitch black. You can't see either!",
-      "text": "With WHAT? It's pitch black. You can't see either!",
+      "text": "Same game. Same auction. But on average, the card group bid more than TWICE as much!",
       "keywords": [
-        "dark",
-        "watching",
-        "what",
-        "sleep",
-        "bathroom",
-        "rent",
-        "ankle",
-        "light",
-        "scared",
-        "something"
-      ]
+        "card",
+        "twice"
+      ],
+      "voice": "Same game. Same auction. [building excitement] But on average, the card group bid more than TWICE as much!"
     },
     {
-      "speaker": "dark",
-      "voice": "[sinister] I know where you sleep.",
-      "text": "I know where you sleep.",
+      "text": "The top bidders? Fifty-three dollars in cash. A hundred forty-two, by card!",
       "keywords": [
-        "dark",
-        "watching",
-        "what",
-        "sleep",
-        "bathroom",
-        "rent",
-        "ankle",
-        "light",
-        "scared",
-        "something"
-      ]
+        "top",
+        "cash",
+        "card"
+      ],
+      "voice": "[curious] The top bidders? Fifty-three dollars in cash. [shocked] A hundred forty-two, by card!"
     },
     {
-      "speaker": "you",
-      "voice": "[cheerful] Great! Then you know where the bathroom is. Walk me there.",
-      "text": "Great! Then you know where the bathroom is. Walk me there.",
+      "text": "Years later, brain scans showed something stranger. Paying by card fired up the REWARD system, whatever the price.",
       "keywords": [
-        "dark",
-        "watching",
-        "what",
-        "sleep",
-        "bathroom",
-        "rent",
-        "ankle",
-        "light",
-        "scared",
-        "something"
-      ]
+        "brain",
+        "stranger",
+        "reward"
+      ],
+      "voice": "[intrigued] Years later, brain scans showed something stranger. [excited] Paying by card fired up the REWARD system, whatever the price."
     },
     {
-      "speaker": "you",
-      "voice": "[annoyed] And you've been in my closet for twelve YEARS. Where's the rent?",
-      "text": "And you've been in my closet for twelve YEARS. Where's the rent?",
+      "text": "So your card isn't just a way to pay. It may be a PUSH to buy.",
       "keywords": [
-        "dark",
-        "watching",
-        "what",
-        "sleep",
-        "bathroom",
-        "rent",
-        "ankle",
-        "light",
-        "scared",
-        "something"
-      ]
+        "pay",
+        "push",
+        "buy"
+      ],
+      "voice": "[confident] So your card isn't just a way to pay. [warning] It may be a PUSH to buy."
     },
     {
-      "speaker": "dark",
-      "voice": "[confused] ...Rent?",
-      "text": "...Rent?",
+      "text": "Before you tap, ask one question. Would I hand over cash for this? If not, you might be paying DOUBLE, for...",
       "keywords": [
-        "dark",
-        "watching",
-        "what",
-        "sleep",
-        "bathroom",
-        "rent",
-        "ankle",
-        "light",
-        "scared",
-        "something"
-      ]
-    },
-    {
-      "speaker": "you",
-      "voice": "[excited] Then it grabs my ankle. Perfect! Do the left one too. They've been killing me since Tuesday.",
-      "text": "Then it grabs my ankle. Perfect! Do the left one too. They've been killing me since Tuesday.",
-      "keywords": [
-        "dark",
-        "watching",
-        "what",
-        "sleep",
-        "bathroom",
-        "rent",
-        "ankle",
-        "light",
-        "scared",
-        "something"
-      ]
-    },
-    {
-      "speaker": "dark",
-      "voice": "[panicking] Please... turn on the light!",
-      "text": "Please... turn on the light!",
-      "keywords": [
-        "dark",
-        "watching",
-        "what",
-        "sleep",
-        "bathroom",
-        "rent",
-        "ankle",
-        "light",
-        "scared",
-        "something"
-      ]
-    },
-    {
-      "speaker": "you",
-      "voice": "[teasing] Why? You SCARED?",
-      "text": "Why? You SCARED?",
-      "keywords": [
-        "dark",
-        "watching",
-        "what",
-        "sleep",
-        "bathroom",
-        "rent",
-        "ankle",
-        "light",
-        "scared",
-        "something"
-      ]
-    },
-    {
-      "speaker": "dark",
-      "voice": "[whispers, terrified] There's something in here... with me.",
-      "text": "There's something in here... with me.",
-      "keywords": [
-        "dark",
-        "watching",
-        "what",
-        "sleep",
-        "bathroom",
-        "rent",
-        "ankle",
-        "light",
-        "scared",
-        "something"
-      ]
+        "cash",
+        "double"
+      ],
+      "voice": "[serious] Before you tap, ask one question. [curious] Would I hand over cash for this? [knowing] If not, you might be paying DOUBLE, for..."
     }
   ],
-  "sfx": []
+  "sfx": [
+    {
+      "name": "whoosh",
+      "prompt": "subtle modern whoosh",
+      "seconds": 0.6
+    },
+    {
+      "name": "pop",
+      "prompt": "soft digital pop",
+      "seconds": 0.5
+    },
+    {
+      "name": "gavel",
+      "prompt": "single wooden auction gavel hit, dry, close",
+      "seconds": 0.6
+    }
+  ]
 }

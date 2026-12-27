@@ -1,62 +1,124 @@
-import { AbsoluteFill, Sequence } from "remotion";
-import { VoiceLine } from "./BrandLayout";
+import { linearTiming, TransitionSeries } from "@remotion/transitions";
+import { slide } from "@remotion/transitions/slide";
+import { wipe } from "@remotion/transitions/wipe";
+import { BrandLayout } from "./BrandLayout";
 import { Music } from "./Music";
-import { DarkScenes } from "./scenes/dark";
+import { AuctionScene } from "./scenes/auction";
+import { BrainScene } from "./scenes/brain";
+import { HookScene } from "./scenes/hook";
+import { CardScene, LoopScene } from "./scenes/payoff";
+import { ResultScene, TopBiddersScene } from "./scenes/result";
 import { Sfx } from "./Sfx";
-import { C } from "./theme";
-import { global as g, sceneStart, scenes } from "./timing";
+import { TRANSITION_FRAMES } from "./theme";
+import { at, sceneFrames, scenes } from "./timing";
 
-const S = "oscuridad/";
-
-// [sonido, fotograma, volumen, segundos]. El fotograma es el de la acción que lo provoca.
-const SOUNDS: [string, number, number, number][] = [
-  ["switch.wav", g(0, "dark") - 6, 0.7, 0.7],
-  ["bigwhoosh.wav", g(0, "didn't") - 14, 0.35, 1.2],
-  ["stamp.wav", g(0, "bill"), 0.8, 0.5],
-  ["growl.mp3", sceneStart(1), 0.35, 1.3],
-  ["boing.wav", g(2, "what"), 0.4, 0.8],
-  ["steps.wav", g(2, "pitch"), 0.4, 0.9],
-  ["bonk.wav", g(2, "either"), 0.9, 0.6],
-  ["bigwhoosh.wav", sceneStart(3) - 4, 0.4, 1.8],
-  ["ding.wav", sceneStart(4), 0.35, 1],
-  ["steps.wav", g(4, "bathroom"), 0.45, 1.6],
-  ["creak.wav", g(5, "closet") - 14, 0.55, 1.2],
-  ["pages.wav", g(5, "twelve") - 8, 0.6, 0.9],
-  ["stamp.wav", g(5, "years"), 0.7, 0.5],
-  ["register.wav", g(5, "rent") - 58, 0.35, 2.8],
-  ["scratch.wav", sceneStart(6) - 22, 0.4, 1],
-  ["whoosh.wav", g(7, "ankle") - 6, 0.5, 0.4],
-  ["grab.wav", g(7, "ankle"), 0.9, 0.4],
-  ["bubble.wav", g(7, "perfect"), 0.5, 0.4],
-  ["knuckles.wav", g(7, "killing") - 44, 0.6, 1.8],
-  ["heartbeat.wav", sceneStart(8), 0.5, 1.7],
-  ["boing.wav", g(9, "scared"), 0.35, 0.8],
-  ["whimper.mp3", sceneStart(10) + 4, 0.25, 1.6],
-  ["switch.wav", g(10, "with") - 6, 0.6, 0.7],
-];
+const timing = linearTiming({ durationInFrames: TRANSITION_FRAMES });
 
 export const ViralShort: React.FC = () => (
-  <AbsoluteFill style={{ backgroundColor: C.ink }}>
-    <Music track="spooky-comedy" />
-    <DarkScenes />
-    {scenes.map((scene, i) => (
-      <Sequence
-        key={scene.audio}
-        name={`Voz ${i + 1}`}
-        from={sceneStart(i)}
-        durationInFrames={scene.durationInFrames}
+  <>
+    <Music />
+    <TransitionSeries>
+      <TransitionSeries.Sequence
+        name="1 Hook"
+        durationInFrames={sceneFrames(0)}
       >
-        <VoiceLine timing={scene} />
-      </Sequence>
-    ))}
-    {SOUNDS.map(([name, at, volume, seconds]) => (
-      <Sfx
-        key={`${name}${at}`}
-        name={S + name}
-        at={Math.max(0, at)}
-        volume={volume}
-        seconds={seconds}
+        <BrandLayout timing={scenes[0]}>
+          <HookScene />
+          <Sfx name="pop" at={at(0, "same")} />
+          <Sfx name="whoosh" at={at(0, "twenty-nine") - 4} />
+          <Sfx name="whoosh" at={at(0, "sixty-one") - 5} />
+        </BrandLayout>
+      </TransitionSeries.Sequence>
+      <TransitionSeries.Transition
+        presentation={slide({ direction: "from-right" })}
+        timing={timing}
       />
-    ))}
-  </AbsoluteFill>
+      <TransitionSeries.Sequence
+        name="2 Subasta"
+        durationInFrames={sceneFrames(1)}
+      >
+        <BrandLayout timing={scenes[1]}>
+          <AuctionScene />
+          <Sfx name="gavel" at={at(1, "auction")} />
+          <Sfx name="whoosh" at={at(1, "sold-out") - 2} />
+          <Sfx name="pop" at={at(1, "cash")} />
+          <Sfx name="pop" at={at(1, "card")} />
+        </BrandLayout>
+      </TransitionSeries.Sequence>
+      <TransitionSeries.Transition
+        presentation={wipe({ direction: "from-bottom" })}
+        timing={timing}
+      />
+      <TransitionSeries.Sequence
+        name="3 Resultado"
+        durationInFrames={sceneFrames(2)}
+      >
+        <BrandLayout timing={scenes[2]}>
+          <ResultScene />
+          <Sfx name="gavel" at={at(2, "auction")} />
+          <Sfx name="whoosh" at={at(2, "card")} />
+          <Sfx name="pop" at={at(2, "twice")} />
+        </BrandLayout>
+      </TransitionSeries.Sequence>
+      <TransitionSeries.Transition
+        presentation={slide({ direction: "from-bottom" })}
+        timing={timing}
+      />
+      <TransitionSeries.Sequence
+        name="4 Mejores postores"
+        durationInFrames={sceneFrames(3)}
+      >
+        <BrandLayout timing={scenes[3]}>
+          <TopBiddersScene />
+          <Sfx name="pop" at={at(3, "fifty-three")} />
+          <Sfx name="whoosh" at={at(3, "hundred")} />
+        </BrandLayout>
+      </TransitionSeries.Sequence>
+      <TransitionSeries.Transition
+        presentation={slide({ direction: "from-right" })}
+        timing={timing}
+      />
+      <TransitionSeries.Sequence
+        name="5 Cerebro"
+        durationInFrames={sceneFrames(4)}
+      >
+        <BrandLayout timing={scenes[4]}>
+          <BrainScene />
+          <Sfx name="pop" at={at(4, "stranger")} />
+          <Sfx name="whoosh" at={at(4, "card")} />
+          <Sfx name="pop" at={at(4, "whatever")} />
+        </BrandLayout>
+      </TransitionSeries.Sequence>
+      <TransitionSeries.Transition
+        presentation={wipe({ direction: "from-left" })}
+        timing={timing}
+      />
+      <TransitionSeries.Sequence
+        name="6 Comprar"
+        durationInFrames={sceneFrames(5)}
+      >
+        <BrandLayout timing={scenes[5]}>
+          <CardScene />
+          <Sfx name="pop" at={at(5, "pay")} />
+          <Sfx name="gavel" at={at(5, "buy")} />
+        </BrandLayout>
+      </TransitionSeries.Sequence>
+      <TransitionSeries.Transition
+        presentation={slide({ direction: "from-bottom" })}
+        timing={timing}
+      />
+      <TransitionSeries.Sequence
+        name="7 Pregunta y bucle"
+        durationInFrames={sceneFrames(6)}
+      >
+        <BrandLayout timing={scenes[6]}>
+          <LoopScene />
+          <Sfx name="pop" at={at(6, "ask")} />
+          <Sfx name="whoosh" at={at(6, "would") - 3} />
+          <Sfx name="pop" at={at(6, "paying")} />
+          <Sfx name="whoosh" at={at(6, "for", 1) - 3} />
+        </BrandLayout>
+      </TransitionSeries.Sequence>
+    </TransitionSeries>
+  </>
 );
