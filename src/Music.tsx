@@ -15,8 +15,8 @@ const volume = (frame: number) => {
   return BASE * interpolate(distance, [1, 5], [1, GAP], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 };
 
-export const Music: React.FC = () => (
+export const Music: React.FC<{ track?: string }> = ({ track = "bed" }) => (
   <Sequence name="Música" layout="none">
-    <Audio src={staticFile("audio/music/bed.mp3")} loop volume={volume} />
+    <Audio src={staticFile(`audio/music/${track}.mp3`)} loop volume={volume} />
   </Sequence>
 );

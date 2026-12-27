@@ -12,10 +12,12 @@ export const Person: React.FC<{
   glasses?: boolean;
   crown?: boolean;
   flip?: boolean;
+  cap?: boolean; // Gorro de dormir
+  talk?: number; // Apertura de la boca, de 0 a 1
   seed?: number;
   children?: React.ReactNode;
-}> = ({ body, skin = "#F2C9A1", hair = C.ink, arm = 0, mood = "smile", glasses, crown, flip, seed = 0, children }) => {
-  const frame = useCurrentFrame() + seed * 17;
+}> = ({ body, skin = "#F2C9A1", hair = C.ink, arm = 0, mood = "smile", glasses, crown, flip, cap, talk = 0, seed = 0, children }) => {
+  const frame = useCurrentFrame() + 12 + seed * 17;
   const blink = frame % 70 < 4 ? 0.1 : 1;
   const bob = Math.sin(frame / 7) * 5;
   const angle = 62 - arm * 122;
@@ -39,9 +41,17 @@ export const Person: React.FC<{
             <path d="M-7 8H7" />
           </g>
         ) : null}
-        {mood === "smile" ? <path d="M-24 42Q0 64 24 42" fill="none" {...stroke} strokeWidth={8} /> : null}
-        {mood === "flat" ? <path d="M-20 48H20" {...stroke} strokeWidth={8} /> : null}
-        {mood === "wow" ? <ellipse cy={50} rx={15} ry={20} fill={C.ink} /> : null}
+        {talk > 0.15 ? <path d={`M-30 38Q0 ${30 - talk * 6} 30 38Q${26} ${50 + talk * 44} 0 ${52 + talk * 44}Q-26 ${50 + talk * 44} -30 38Z`} fill="#7A1F2B" {...stroke} strokeWidth={8} /> : null}
+        {talk <= 0.15 && mood === "smile" ? <path d="M-24 42Q0 64 24 42" fill="none" {...stroke} strokeWidth={8} /> : null}
+        {talk <= 0.15 && mood === "flat" ? <path d="M-20 48H20" {...stroke} strokeWidth={8} /> : null}
+        {talk <= 0.15 && mood === "wow" ? <ellipse cy={50} rx={15} ry={20} fill={C.ink} /> : null}
+        {cap ? (
+          <g>
+            <path d="M-88 -46C-80 -150 20 -190 120 -150C150 -138 166 -96 158 -60C140 -96 104 -100 86 -46Z" fill="#10B981" {...stroke} />
+            <rect x={-98} y={-66} width={196} height={42} rx={21} fill={C.paper} {...stroke} />
+            <circle cx={160} cy={-46} r={26} fill={C.paper} {...stroke} />
+          </g>
+        ) : null}
         {crown ? <path d="M-74 -92L-84 -168L-38 -128L0 -184L38 -128L84 -168L74 -92Z" fill={C.ball} {...stroke} /> : null}
       </g>
       <g transform={`translate(92 6) rotate(${angle})`}>

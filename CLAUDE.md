@@ -6,6 +6,23 @@ al resto de este archivo en tema, duración, número de palabras o estructura, m
 Formato: 1080x1920, 30 fps, 35-55 s. Voz: Brian (`nPczCjzI2devNBz1zQrb`), `eleven_v3`,
 stability 0.5, similarity_boost 0.75, style 0.4, acelerada x1,1. El usuario pidió una voz con subidas y bajadas, no plana.
 
+## Voces aprobadas por el usuario
+Todas con `eleven_v3`, stability 0.5, similarity_boost 0.75, style 0.4, aceleradas x1,1. Se eligen con `speaker` en `content/short.json`.
+- **Comedia ("Why are we scared of...?"):** `you` = Liam (`TX3LPaxmHKxFdv7VOQHJ`), narrador con descaro; `dark` = Callum
+  (`N2lVS1w4EtoT3dr4eOWO`), el miedo de turno, que empieza amenazando y acaba asustado. No las cambies sin preguntar.
+- **Documental y "What if":** `brian` = Brian (`nPczCjzI2devNBz1zQrb`).
+
+## Sonido
+- Efectos: primero `earshot` (`.venv/bin/earshot make "a creaky door" -o public/audio/sfx/<tema>/creak.wav --mono`), uso comercial
+  libre. Lee su respuesta: si dice "makes no X" o "the pick is a guess", usa ElevenLabs. Se instala con `scripts/setup-sound.sh`.
+- `real-sfx` es el apoyo si el usuario aporta grabaciones propias (solo CC0: el repositorio es público).
+- Cada efecto va en el fotograma de la acción que lo provoca (lista `SOUNDS` de `src/ViralShort.tsx`).
+- Música por formato en `public/audio/music/`: `bed` (intriga, documental) y `spooky-comedy` (comedia de miedos). Reutilízala.
+
+## Animación
+- Personajes fijos: `Person` con gorro de dormir verde (`cap`) y `Fear` (el miedo de turno), con boca sincronizada (`mouth`).
+- Cada movimiento lo provoca el anterior y cada corte continúa la dirección del plano previo.
+
 ## Identidad
 Fondo `#090A0F`, blanco `#FFFFFF`, esmeralda `#10B981` (ganancias y palabras clave), rojo `#FF6250` solo para pérdidas.
 Los colores se definen en `src/theme.ts`. Logo en `brand/logo.svg` y banner en `brand/banner.html`; `npm run brand` regenera los PNG.

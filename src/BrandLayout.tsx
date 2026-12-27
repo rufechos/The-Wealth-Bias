@@ -8,9 +8,9 @@ import type { SceneTiming } from "./types";
 // Lo importante va entre y=200 e y=1080; debajo están los subtítulos y la interfaz de Shorts.
 export const SAFE = { top: 200, bottom: 440, left: 80, right: 130 } as const;
 
-export const BrandLayout: React.FC<{ timing: SceneTiming; children: React.ReactNode }> = ({ timing, children }) => (
-  <AbsoluteFill style={{ backgroundColor: C.ink, overflow: "hidden" }}>
-    {children}
+// Voz y subtítulos de una frase o escena.
+export const VoiceLine: React.FC<{ timing: SceneTiming }> = ({ timing }) => (
+  <>
     <div
       style={{
         position: "absolute",
@@ -23,8 +23,18 @@ export const BrandLayout: React.FC<{ timing: SceneTiming; children: React.ReactN
         justifyContent: "center",
       }}
     >
-      <Captions words={timing.words} keywords={timing.keywords} />
+      <Captions words={timing.words} keywords={timing.keywords} color={SPEAKER_COLOR[timing.speaker ?? ""]} />
     </div>
     <Audio src={staticFile(timing.audio)} volume={1} />
+  </>
+);
+
+// Cada personaje habla en su color para que se sepa quién es sin mirar.
+const SPEAKER_COLOR: Record<string, string | undefined> = { dark: "#CDB8FF" };
+
+export const BrandLayout: React.FC<{ timing: SceneTiming; children: React.ReactNode }> = ({ timing, children }) => (
+  <AbsoluteFill style={{ backgroundColor: C.ink, overflow: "hidden" }}>
+    {children}
+    <VoiceLine timing={timing} />
   </AbsoluteFill>
 );

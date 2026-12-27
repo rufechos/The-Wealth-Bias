@@ -11,3 +11,8 @@ client_secret*.json
 out/*
 !out/metadata.json
 !out/production-history.log
+
+# Herramientas de sonido: se instalan con scripts/setup-sound.sh
+.venv/
+.claude/skills/real-sfx/vendor/
+.claude/skills/real-sfx/**/__pycache__/

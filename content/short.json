@@ -2,7 +2,10 @@
   "id": "scared-of-the-dark",
   "format": "por-que-nos-da-miedo",
   "experiment": "Formato de miedos con humor y dos voces, frente al documental del primer vídeo",
-  "prediction": null,
+  "prediction": {
+    "retencion_3s": 80,
+    "porcentaje_medio_visto": 85
+  },
   "scenes": [
     {
       "speaker": "you",

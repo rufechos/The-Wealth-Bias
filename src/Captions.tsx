@@ -23,7 +23,7 @@ const toBlocks = (words: Word[]) => {
 
 const clean = (text: string) => text.toLowerCase().replace(/[^a-z0-9%$']/g, "");
 
-export const Captions: React.FC<{ words: Word[]; keywords: string[] }> = ({ words, keywords }) => {
+export const Captions: React.FC<{ words: Word[]; keywords: string[]; color?: string }> = ({ words, keywords, color = C.paper }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -56,7 +56,7 @@ export const Captions: React.FC<{ words: Word[]; keywords: string[] }> = ({ word
           key={word.start}
           style={{
             display: "inline-block",
-            color: keywords.includes(clean(word.text)) ? C.word : C.paper,
+            color: keywords.includes(clean(word.text)) ? C.word : color,
             opacity: t >= word.start ? 1 : 0,
             scale: interpolate(frame - word.start * fps, [0, 5], [0.6, 1], {
               extrapolateLeft: "clamp",

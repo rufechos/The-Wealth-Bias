@@ -18,3 +18,12 @@ export const at = (scene: number, word: string, occurrence = 0) => {
 
 // Fotograma del vídeo en que empieza cada escena.
 export const sceneStart = (i: number) => scenes.slice(0, i).reduce((sum, scene) => sum + scene.durationInFrames, 0);
+
+// Fotograma del vídeo en que se pronuncia una palabra.
+export const global = (scene: number, word: string, occurrence = 0) => sceneStart(scene) + at(scene, word, occurrence);
+
+// Apertura de la boca (0 a 1) de quien habla en esa escena, en un fotograma del vídeo.
+export const mouth = (scene: number, frame: number) => {
+  const t = (frame - sceneStart(scene)) / 30;
+  return scenes[scene].words.some((w) => t >= w.start && t <= w.end) ? 0.35 + 0.65 * Math.abs(Math.sin(frame * 0.95)) : 0;
+};
