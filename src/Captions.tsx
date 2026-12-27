@@ -66,7 +66,7 @@ export const Captions: React.FC<{ words: Word[]; keywords: string[] }> = ({ word
             opacity: t >= word.start ? 1 : 0.45,
           }}
         >
-          {word.text}
+          {word.text.replace(/,$/, "")}
         </span>
       ))}
     </div>

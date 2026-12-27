@@ -25,7 +25,8 @@ Los colores se definen en `src/theme.ts`. Logo en `brand/logo.svg` y banner en `
    - Cada escena va dentro de `<BrandLayout>`; transiciones `slide` o `wipe` de 8 fotogramas en `<TransitionSeries>`.
    - Un icono de `lucide-react` o un gráfico de `src/visuals/` por escena, y nada estático más de 2 s.
    - Efectos con `<Sfx>` (volumen 0.3); voz a 1.0.
-   - `npm run lint`, después `npm run render`, y revisa fotogramas antes de entregar.
+   - Sincroniza con la voz usando `at(escena, "palabra")` de `src/timing.ts`.
+   - `npm run lint`, después `npm run render` (incluye volumen a -14 LUFS), y revisa fotogramas antes de entregar.
 5. **Publicación:** escribe `out/metadata.json` (`title` de máximo 50 caracteres + #Shorts, `description` de 2 líneas
    con 3-5 hashtags, `tags`). Se programa con vidIQ en el siguiente hueco libre de las 14:00 o 22:00, hora de Madrid.
    vidIQ exige que el usuario apruebe cada borrador antes de programarlo.
