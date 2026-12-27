@@ -12,14 +12,22 @@ Los colores se definen en `src/theme.ts`. Logo en `brand/logo.svg` y banner en `
 - Ninguna clave, token ni contraseña entra en el repositorio, los commits o los registros.
 - La clave de ElevenLabs está guardada en el entorno de la nube y la inyecta el proxy. En local se usa la variable `ELEVENLABS_API_KEY`.
 
+## Presupuesto de vidIQ (1 Short al día, plan de 150 créditos al mes)
+Todo se hace en una sesión semanal, los lunes. Máximo 30 créditos por semana; 20 hasta el 27 de enero de 2027.
+- Reclama antes los créditos diarios gratuitos (`vidiq_daily_credits_claim`). Lo que sumen es margen, no gasto previsto.
+- Investigación, 10-20 créditos: 2 búsquedas de outliers con muchos resultados y, si hay margen, 1 de palabras clave y
+  1 transcripción. De ahí salen **7 temas**, que se guardan en `research/topic-queue.md`.
+- Revisión de resultados, 10 créditos: 1 consulta con los datos de todos los vídeos y 1 curva de retención.
+- El resto de días no se consulta vidIQ: se toma el siguiente tema de la cola y se verifica con búsqueda web, que es gratis.
+
 ## Pipeline por vídeo
-0. **Aprender:** lee `research/learnings.md` y aplica sus reglas. Si hay vídeos en `content/archive/` con más de 72 horas
-   y sin informe en `research/reviews/`, revísalos antes con el agente `analista-resultados`.
+0. **Aprender:** lee `research/learnings.md` y aplica sus reglas. Una vez por semana, el agente
+   `analista-resultados` revisa los vídeos de `content/archive/` con más de 72 horas.
    Aplica como mucho un experimento por vídeo y anótalo en `content/short.json`: `experiment` y `prediction`
    (retención a 3 s y porcentaje medio visto que esperas).
-1. **Investigación (vidIQ):** outliers >5x de los últimos 7 días sobre "money psychology", "behavioral finance",
-   "wealth habits", "hidden economics" y "cognitive biases money". Toma los 3 mejores, analiza transcripciones,
-   comentarios y gancho. Elige un tema original que no esté en `research/published-topics.log` y añádelo.
+1. **Investigación (vidIQ, solo en la sesión semanal; a diario se usa `research/topic-queue.md`):** outliers >5x de los últimos 7 días sobre "money psychology", "behavioral finance",
+   "wealth habits", "hidden economics" y "cognitive biases money". Analiza los mejores y su gancho; pide
+   transcripciones y comentarios solo si cabe en el presupuesto. Elige un tema original que no esté en `research/published-topics.log` y añádelo.
 2. **Guion:** 90-120 palabras en 5-7 escenas de 4-8 s. Gancho contraintuitivo en los 2 primeros segundos, sin saludos,
    frases cortas y final en bucle. Comprueba con una fuente las cifras y estudios que cites. Escríbelo en `content/short.json`:
    `text` es la frase y `voice` la misma frase con indicaciones de interpretación (`[curious]`, `[shocked]`) y MAYÚSCULAS para el énfasis.
